@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fala Cidadão - Portal do Cidadão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>📢 Fala, cidadão</h1>
+                <p>Sua voz transformando a cidade</p>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#reportar">Reportar</a>
+                <a href="#acompanhar">Acompanhar</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="home" class="section home"> <!-- Mantivemos a .section -->
+    <div class="home-container"> <!-- Uma nova div para organizar o conteúdo -->
+        <div class="home-text">
+            <h2> Função do projeto "Fala, cidadão"</h2>
+            <p>Nosso objetivo é estreitar a distância entre o cidadão e a gestão municipal. Através desta plataforma digital, centralizamos reclamações sobre infraestrutura e serviços urbanos, garantindo que cada chamado chegue ao setor competente sem burocracia. Mais do que um software de relatos, somos uma ferramenta de cidadania ativa para otimizar a zeladoria da nossa cidade.</p>
+            <div class="objetivo-badge">
+                <strong>🎯 Objetivo:</strong> Desenvolver uma plataforma digital que permita aos cidadãos registrarem e acompanharem denúncias de problemas urbanos, facilitando a comunicação entre a população e os órgãos responsáveis
+            </div>
+        </div>
+        <div class="home-image-container">
+            <div class="slide-frame"></div>
+        </div>
+    </div>
+</section>
+
+<section id="reportar" class="section report-section">
+
+    <div class="report-header">
+        <h2> Central de Reclamações</h2>
+        <p>
+            Registre problemas urbanos de forma rápida e acompanhe o andamento da solicitação.
+        </p>
+    </div>
+
+    <div class="report-layout">
+
+        <!-- FORMULÁRIO -->
+        <div class="report-card">
+
+            <div id="alertMessage" class="alert"></div>
+
+            <form id="complaintForm">
+
+                <div class="form-group">
+                    <label for="nome">Nome completo *</label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        required
+                        placeholder="Digite seu nome completo"
+                    >
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="email">E-mail *</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            required
+                            placeholder="seu@email.com"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefone">Telefone *</label>
+
+                        <input
+                            type="tel"
+                            id="telefone"
+                            required
+                            placeholder="(11) 99999-9999"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="categoria">Categoria *</label>
+
+                        <select id="categoria" required>
+                            <option value="">Selecione uma categoria</option>
+
+                            <option value="Buraco na Via">
+                                 Buraco na via
+                            </option>
+
+                            <option value="Falta de Iluminação">
+                                 Falta de iluminação
+                            </option>
+
+                            <option value="Acúmulo de Lixo">
+                                 Acúmulo de lixo
+                            </option>
+
+                            <option value="Vazamento de Água">
+                                 Vazamento de água
+                            </option>
+
+                            <option value="Árvore com risco de Queda">
+                                 Árvore com risco de queda
+                            </option>
+
+                            <option value="Problema no saneamento">
+                                 Problema no saneamento
+                            </option>
+
+                            <option value="Outros">
+                                📌 Outros
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="prioridade">Prioridade *</label>
+
+                        <select id="prioridade">
+                            <option>Alta</option>
+                            <option>Média</option>
+                            <option>Baixa</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="endereco">Endereço *</label>
+
+                    <input
+                        type="text"
+                        id="endereco"
+                        required
+                        placeholder="Rua, nº, bairro e referência"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="descricao">Descrição detalhada *</label>
+
+                    <textarea
+                        id="descricao"
+                        required
+                        placeholder="Explique detalhadamente o problema encontrado..."
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="fotos">Anexar imagens</label>
+
+                    <div class="upload-area">
+
+                        <input
+                            type="file"
+                            id="fotos"
+                            accept="image/*"
+                            multiple
+                        >
+
+                        <p>
+                            Arraste imagens ou clique para selecionar
+                        </p>
+
+                        <small>
+                            Máximo de 3 imagens
+                        </small>
+
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    ✅ Enviar Reclamação
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside class="report-sidebar">
+
+            <div class="sidebar-card">
+
+                <h3>📌 Dicas de Relato</h3>
+
+                <ul>
+                    <li>Descreva claramente o problema</li>
+                    <li>Informe pontos de referência</li>
+                    <li>Adicione imagens quando possível</li>
+                    <li>Escolha a prioridade correta</li>
+                </ul>
+
+            </div>
+
+            <div class="sidebar-card">
+
+                <h3>📊 Status possíveis</h3>
+
+                <div class="status-item aberto">
+                    Aberto
+                </div>
+
+                <div class="status-item analise">
+                    Em análise
+                </div>
+
+                <div class="status-item resolvido">
+                    Resolvido
+                </div>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Projeto "Fala, Cidadão" - UNINOVE</p>
+        <p>Desenvolvido por: Pablo Arthur, Kauan Leonardo, Rafael de Jesus, Kaique Eduão, Andreza dos Santos, Matheus Gonçalves, Jhully Crystynne</p>
+        <p>Trabalho Acadêmico - Engenharia de Software</p>
+    </footer>
+
+    <div class="back-to-top" id="backToTop">↑</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
